@@ -21,3 +21,4 @@ Performance appraisal every few minutes with funny comments.
 * Team building trust exercise -- smooze with superiors by catching them and break inferiors spirits by dropping them
 * Place the hierarchy on the organogram (ambiguous job titles)
 * Brain storming session (clicking on stupid ideas)
+* James's disgusting toilet idea
