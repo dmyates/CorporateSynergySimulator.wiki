@@ -16,7 +16,7 @@ Performance appraisal every few minutes with funny comments.
 * Avoid taking the deadly frot food at the company canteen -- take enough not to go hungry but don't take green food -- fill fullness meter
 * Close the phishing Word document before macros automatically get enabled and pwn your organisation
 * Dial tech support on landline when the computer machine no worky (order of the buttons randomises)
-* Smile every time the client looks at you during the business lunch
+* Smile every time the client looks at you during the business lunch. Have actions like give report, assure and blame person next to you.
 * Pick the right slides in the right order for your Powerpoint strategy presentation to the board (player clicks templates)
 * Team building trust exercise -- smooze with superiors by catching them and break inferiors spirits by dropping them
 * Place the hierarchy on the organogram (ambiguous job titles)
