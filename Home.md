@@ -19,7 +19,7 @@ Performance appraisal every few minutes with funny comments.
 * Smile every time the client looks at you during the business lunch. Have actions like give report, assure and blame person next to you.
 * Pick the right slides in the right order for your Powerpoint strategy presentation to the board (player clicks templates)
 * Team building trust exercise -- smooze with superiors by catching them and break inferiors spirits by dropping them
-* Place the hierarchy on the organogram (ambiguous job titles)
+* Place the hierarchy on the organogram according to a randomised set of rules shown at the start (senior > associate > junior; marketing always at the bottom; etc)
 * Brain storming session (clicking on stupid ideas)
 * James's disgusting toilet idea
 * James's perverted sexual harassment suit idea
