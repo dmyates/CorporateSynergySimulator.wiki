@@ -8,3 +8,7 @@
 * Restart your computer after it has an error
 * Delete spam from inbox quickly without deleting the one legit email
 * Avoid taking the deadly frot food at the company canteen -- take enough not to go hungry but don't take green food -- fill fullness meter
+* Close the phishing Word document before macros automatically get enabled and pwn your organisation
+* Dial tech support on landline when the computer machine no worky (order of the buttons randomises)
+* Smile every time the client looks at you during the business lunch
+* Pick the right slides in the right order for your Powerpoint strategy presentation to the board (player clicks templates)
