@@ -22,3 +22,4 @@ Performance appraisal every few minutes with funny comments.
 * Place the hierarchy on the organogram (ambiguous job titles)
 * Brain storming session (clicking on stupid ideas)
 * James's disgusting toilet idea
+* James's perverted sexual harassment suit idea
