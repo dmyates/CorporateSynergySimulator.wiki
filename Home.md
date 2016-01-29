@@ -1,5 +1,9 @@
 # CorporateSynergySimulator
 
+Artstyle will look like Powerpoint with autoshapes
+
+## Minigames
+
 * You have to drink your coffee before it gets cold, but too fast that you have to refill it too much
 * Dodge coworkers, fax machines & other office hazards on your way to the coffee maker
 * Memorise corporate values and repeat them in the correct order. (MCQ form)
